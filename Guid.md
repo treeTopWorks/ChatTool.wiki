@@ -13,8 +13,7 @@ Loadmap
     - [ ] real data: 유저에게 `개인화된` 컨텐츠 웹뷰 링크 전달
 - [ ] 고객 관리: 헤어관리법, 리마인더 제공
 
-![bot1](./imgs/chatbot_1.png)
-![bot1](./imgs/chatbot_2.png)
+![bot1](./imgs/chatbot.png)
 
 #### Channel
 - [x] Kakaotalk: 알림톡, 친구톡
