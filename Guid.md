@@ -13,8 +13,8 @@ Loadmap
     - [ ] real data: 유저에게 `개인화된` 컨텐츠 웹뷰 링크 전달
 - [ ] 고객 관리: 헤어관리법, 리마인더 제공
 
-![bot1](/imgs/chatbot_1.png)
-![bot1](/imgs/chatbot_2.png)
+![bot1](./imgs/chatbot_1.png)
+![bot1](./imgs/chatbot_2.png)
 
 #### Channel
 - [x] Kakaotalk: 알림톡, 친구톡
@@ -34,7 +34,7 @@ Kakaotalk Bizmessage
 ===
 [homepage](https://bizmessage.kakao.com/#none), [가이드 문서](https://bizmessage.kakao.com/assets/file/bizmessage.pdf)
 
-![api_category](/imgs/kakao_api_category.png)
+![api_category](./imgs/kakao_api_category.png)
 
 ### 알림톡: 
 `전화번호`를 통해 메세지를 보냄(친구 수락 없이 보낼수 있음), API가 공개되어 있지 않고 지정된 업체를 통해서 사용해야함, ex)[API STORE](https://www.apistore.co.kr/api/apiViewPrice.do?service_seq=558)
@@ -50,7 +50,7 @@ Kakaotalk Bizmessage
 #### 구현 기능
 - `고객 예약`: `자동응답`기능 구현
 
-![api_category](/imgs/auto_feedback.jpg)
+![api_category](./imgs/auto_feedback.jpg)
 
 #### Spec
 - Google Compute(App) Engine, Node.JS, ES6, Firebase, Kakao API
